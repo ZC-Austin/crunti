@@ -1,0 +1,24 @@
+{
+  "name": "crunti",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered video automation platform for creators",
+  "scripts": {
+    "dev": "pnpm --parallel -r run dev",
+    "dev:web": "pnpm --filter @crunti/web dev",
+    "dev:api": "pnpm --filter @crunti/api dev",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "db:push": "pnpm --filter @crunti/api db:push",
+    "db:migrate": "pnpm --filter @crunti/api db:migrate",
+    "db:studio": "pnpm --filter @crunti/api db:studio"
+  },
+  "keywords": [
+    "video",
+    "automation",
+    "creator",
+    "ai"
+  ],
+  "author": "",
+  "license": "UNLICENSED"
+}
